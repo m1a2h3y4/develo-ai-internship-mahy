@@ -6,12 +6,14 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "matplotlib>=3.11.2",
+    "openai>=3.76.1",
     "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
     "seaborn>=0.13.2",
 ]
 
 [project.scripts]
-week01-data-explorer = "week01_data_explorer:main"
+explore = "week01_data_explorer.explorer:main"
 
 [build-system]
 requires = ["uv_build>=0.13.17,<0.14.0"]
