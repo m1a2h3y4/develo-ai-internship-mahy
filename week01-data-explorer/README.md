@@ -30,7 +30,7 @@ uv sync --dev
 ## Run the Data Explorer
 
 ```bash
-uv run python -m week01_data_explorer.explorer src/week01_data_explorer/WA_Fn-UseC_-HR-Employee-Attrition.csv
+uv run --directory ./week01-data-explorer explore ./src/week01_data_explorer/sample.csv
 ```
 
 ## Run Tests
