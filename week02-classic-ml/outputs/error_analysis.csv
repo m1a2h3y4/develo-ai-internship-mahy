@@ -1,0 +1,6 @@
+Age,MonthlyIncome,JobSatisfaction,OverTime,YearsAtCompany,Actual,Predicted,Probability_of_Leaving
+32,3433,3,No,5,Stayed,Left,0.6684027402412639
+40,9705,2,No,1,Stayed,Left,0.7176064164600113
+41,2107,1,No,1,Left,Stayed,0.48157874982281523
+54,4440,1,Yes,5,Stayed,Left,0.64986015148216
+25,4256,1,No,5,Stayed,Left,0.7459731809892166
